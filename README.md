@@ -1,6 +1,6 @@
 # PyTorch 단일 객체 탐지 / Single Object Detection with PyTorch
 
-> **English summary.** An end-to-end single-object detection pipeline in PyTorch — parsing Pascal-VOC-style XML annotations, scaling and drawing bounding boxes, building a custom `Dataset`/`DataLoader`, and training a CNN that jointly predicts the bounding box and class. Practice materials from the NVIDIA AI Academy Seoul program.
+> **English summary.** An end-to-end single-object detection pipeline in PyTorch — parsing Pascal-VOC-style XML annotations, scaling and drawing bounding boxes, building a custom `Dataset`/`DataLoader`, and training a CNN that jointly predicts the bounding box and class.
 
 ![Python](https://img.shields.io/badge/Python-3.x-3776AB?logo=python&logoColor=white)
 ![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?logo=pytorch&logoColor=white)
